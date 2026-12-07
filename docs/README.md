@@ -15,11 +15,11 @@ It is built to stay inside the memory limits of low-end 4 GB Android phones. No 
 
 **Optimized pipeline: live transcription, memory stays flat**
 
-VIDEO_1_LINK
+[VIDEO_1_LINK](https://drive.google.com/file/d/1MJxG1R03cqpJmwaJbiTgM8R2916WAB2k/view?usp=sharing)
 
 **App ready: model loaded once and kept, idle memory**
 
-VIDEO_2_LINK
+[VIDEO_2_LINK](https://drive.google.com/file/d/1WO7xq8_15ueSej3WAgvYYB8JRbjHUWsK/view?usp=sharing)
 
 ## Results on a real device
 
