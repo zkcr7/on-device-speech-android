@@ -1,0 +1,35 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.whisperstream'
+version = '1.0.0'
+
+android {
+  namespace "expo.modules.whisperstream"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+    externalNativeBuild {
+      cmake {
+        // Static C++ runtime: our .so is self-contained and can't clash with React Native's libc++_shared.
+        arguments "-DANDROID_STL=c++_static",
+                  "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON",
+                  "-DCMAKE_BUILD_TYPE=Release" // fast native code even in debug builds
+      }
+    }
+    ndk {
+      // Both target phones (and almost every phone since 2019) are arm64.
+      abiFilters "arm64-v8a"
+    }
+  }
+  externalNativeBuild {
+    cmake {
+      path "src/main/cpp/CMakeLists.txt"
+    }
+  }
+  lintOptions {
+    abortOnError false
+  }
+}

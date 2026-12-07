@@ -1,0 +1,8 @@
+{
+  "name": "whisper-stream",
+  "version": "1.0.0",
+  "description": "On-device Whisper speech-to-text for Expo (Android), memory-safe streaming",
+  "main": "index.ts",
+  "license": "MIT",
+  "private": true
+}
